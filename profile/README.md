@@ -1,6 +1,6 @@
 # Sourso GTM Labs
 
-Open R&D behind [Sourso](https://trysourso.com/) — an AI CMO for GEO, building toward an AI-native go-to-market (GTM) network.
+Open research and development in AI search, generative engine optimization, and agent-based marketing systems.
 
 ## What Sourso is
 
